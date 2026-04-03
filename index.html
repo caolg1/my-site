@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程学习平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>学习平台</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">首页</a></li>
+                <li><a href="#courses">课程</a></li>
+                <li><a href="#resources">资源</a></li>
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <div class="search-box">
+                <input type="text" placeholder="搜索课程...">
+                <button>搜索</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>欢迎来到在线学习平台</h2>
+            <p>探索丰富的课程资源，开启你的学习之旅</p>
+            <button class="btn-primary">立即开始</button>
+        </div>
+    </section>
+
+    <!-- 课程分类 -->
+    <section class="categories">
+        <h2>课程分类</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=programming%20course%20icon%20modern%20design&image_size=square" alt="编程开发">
+                <h3>编程开发</h3>
+                <p>学习各种编程语言和开发技能</p>
+            </div>
+            <div class="category-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=business%20course%20icon%20modern%20design&image_size=square" alt="商业管理">
+                <h3>商业管理</h3>
+                <p>提升商业思维和管理能力</p>
+            </div>
+            <div class="category-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=design%20course%20icon%20modern%20design&image_size=square" alt="设计创意">
+                <h3>设计创意</h3>
+                <p>学习设计原理和创意技巧</p>
+            </div>
+            <div class="category-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=language%20course%20icon%20modern%20design&image_size=square" alt="语言学习">
+                <h3>语言学习</h3>
+                <p>掌握各种外语和沟通技巧</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门课程 -->
+    <section id="courses" class="courses">
+        <h2>热门课程</h2>
+        <div class="course-grid">
+            <div class="course-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=python%20programming%20course%20modern%20design&image_size=landscape_16_9" alt="Python编程基础">
+                <div class="course-info">
+                    <h3>Python编程基础</h3>
+                    <p>从零开始学习Python编程，掌握核心概念和实践技能</p>
+                    <div class="course-meta">
+                        <span>4.9 ★</span>
+                        <span>1,200+ 学生</span>
+                        <span>初级</span>
+                    </div>
+                    <button class="btn-secondary">查看详情</button>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=web%20development%20course%20modern%20design&image_size=landscape_16_9" alt="Web前端开发">
+                <div class="course-info">
+                    <h3>Web前端开发</h3>
+                    <p>学习HTML、CSS和JavaScript，构建现代化的网站</p>
+                    <div class="course-meta">
+                        <span>4.8 ★</span>
+                        <span>950+ 学生</span>
+                        <span>中级</span>
+                    </div>
+                    <button class="btn-secondary">查看详情</button>
+                </div>
+            </div>
+            <div class="course-card">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=data%20analysis%20course%20modern%20design&image_size=landscape_16_9" alt="数据分析入门">
+                <div class="course-info">
+                    <h3>数据分析入门</h3>
+                    <p>学习数据处理和分析方法，提升数据驱动决策能力</p>
+                    <div class="course-meta">
+                        <span>4.7 ★</span>
+                        <span>800+ 学生</span>
+                        <span>初级</span>
+                    </div>
+                    <button class="btn-secondary">查看详情</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学习资源 -->
+    <section id="resources" class="resources">
+        <h2>学习资源</h2>
+        <div class="resource-grid">
+            <div class="resource-card">
+                <h3>视频教程</h3>
+                <p>丰富的视频课程，帮助你快速掌握知识点</p>
+                <a href="#">浏览资源</a>
+            </div>
+            <div class="resource-card">
+                <h3>文档资料</h3>
+                <p>详细的学习文档和参考资料，加深理解</p>
+                <a href="#">浏览资源</a>
+            </div>
+            <div class="resource-card">
+                <h3>练习题库</h3>
+                <p>大量的练习题，巩固所学知识</p>
+                <a href="#">浏览资源</a>
+            </div>
+            <div class="resource-card">
+                <h3>学习社区</h3>
+                <p>与其他学习者交流，分享学习经验</p>
+                <a href="#">加入社区</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <h2>关于我们</h2>
+        <div class="about-content">
+            <p>我们是一个专注于提供高质量在线教育的平台，致力于为学习者提供丰富的课程资源和优质的学习体验。我们的团队由经验丰富的教育工作者和行业专家组成，致力于打造一个便捷、高效的学习环境。</p>
+            <p>无论你是想提升专业技能，还是探索新的知识领域，我们都能为你提供适合的学习资源和支持。</p>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact">
+        <h2>联系我们</h2>
+        <div class="contact-form">
+            <input type="text" placeholder="姓名">
+            <input type="email" placeholder="邮箱">
+            <textarea placeholder="留言"></textarea>
+            <button class="btn-primary">提交</button>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>学习平台</h3>
+                <p>提供高质量的在线教育资源</p>
+            </div>
+            <div class="footer-section">
+                <h4>快速链接</h4>
+                <ul>
+                    <li><a href="#">首页</a></li>
+                    <li><a href="#courses">课程</a></li>
+                    <li><a href="#resources">资源</a></li>
+                    <li><a href="#about">关于我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>联系我们</h4>
+                <p>邮箱: contact@example.com</p>
+                <p>电话: 123-456-7890</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 学习平台. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
